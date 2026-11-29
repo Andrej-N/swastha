@@ -1,7 +1,35 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.swastha.rs/sitemap.xml
+# Pretraživači i AI asistenti: eksplicitno dozvoljeno
+User-agent: Googlebot
+Allow: /
 
-# Crawl-delay suggestion for polite crawling
-Crawl-delay: 1
+User-agent: Bingbot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+Sitemap: https://www.swastha.rs/sitemap.xml
