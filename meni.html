@@ -82,6 +82,9 @@ a{color:inherit}
 
 .wrap{max-width:1280px;margin:0 auto;padding:0 22px}
 .top{display:flex;justify-content:space-between;align-items:center;padding:20px 0 0}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:8px;color:var(--muted);font-size:14.5px;text-decoration:none}
+.back:hover{color:var(--green)}
+.back+.top{padding-top:4px}
 .wm{font:400 26px var(--font-display);letter-spacing:.04em}
 .tel{font-size:15px;text-decoration:none;padding:12px 0}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px 40px;padding:44px 0 22px}
@@ -225,7 +228,8 @@ body{position:relative}
 </head>
 <body>
 <div class="wrap">
-  <header class="top"><a class="logo" href="https://www.swastha.rs/" aria-label="Swastha Catering"><span class="l1" aria-hidden="true">SWASTHA</span><span class="l2" aria-hidden="true">CATERING</span></a>
+  <a class="back" href="index.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg><span data-i="back"></span></a>
+  <header class="top"><a class="logo" href="index.html" aria-label="Swastha Catering"><span class="l1" aria-hidden="true">SWASTHA</span><span class="l2" aria-hidden="true">CATERING</span></a>
     <div class="topr"><div class="langsw" role="group" aria-label="Jezik / Language"><button type="button" data-lang="sr">SR</button><button type="button" data-lang="en">EN</button></div><a class="tel" href="tel:+38163662827">+381 63 662 827</a></div></header>
   <div class="weeks" id="weeks" role="group"></div>
   <div class="head">
@@ -263,7 +267,8 @@ body{position:relative}
 <footer class="foot">
   <p><a href="tel:+38163662827">+381 63 662 827</a></p>
   <p><a href="mailto:swasthabgd@gmail.com">swasthabgd@gmail.com</a></p>
-  <p><a href="https://www.swastha.rs/">www.swastha.rs</a></p>
+  <p><a href="index.html">www.swastha.rs</a></p>
+  <p><a class="back" href="index.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg><span data-i="back"></span></a></p>
   <p class="fine" data-i="fine"></p>
 </footer>
 
@@ -407,7 +412,7 @@ body{position:relative}
       dayLong: function (d, m) { return d + '. ' + TX.sr.mon[m]; },
       dayG: function (d, m) { return d + '. ' + TX.sr.monG[m]; },
       inWeek: { next: 'sledeća nedelja', 'this': 'ova nedelja' },
-      docTitle: 'Swastha jelovnik'
+      docTitle: 'Swastha jelovnik', back: 'Nazad na sajt'
     },
     en: {
       days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], short: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'],
@@ -458,7 +463,7 @@ body{position:relative}
       dayLong: function (d, m) { return d + ' ' + TX.en.mon[m]; },
       dayG: function (d, m) { return d + ' ' + TX.en.mon[m]; },
       inWeek: { next: 'next week', 'this': 'this week' },
-      docTitle: 'Swastha menu'
+      docTitle: 'Swastha menu', back: 'Back to the website'
     }
   };
   var TAGMAP = { p: ['posno', 'vege'], v: ['vege'], m: ['meso'], r: ['riba'], rp: ['riba', 'posno'] };
