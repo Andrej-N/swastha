@@ -213,6 +213,13 @@
         .cta-btn:hover { background: transparent; color: var(--ink); }
         .hero-cta { margin-top: 2.2rem; background: #fff; color: var(--ink); border-color: #fff; }
         .hero-cta:hover { background: transparent; color: #fff; }
+        .hero-cta-alt { background: transparent; color: #fff; }
+        .hero-cta-alt:hover { background: #fff; color: var(--ink); }
+        .page-hero-content .cta-btn, .cta-section .cta-btn { margin-left: 0.3rem; margin-right: 0.3rem; }
+        .cta-btn-ghost { background: transparent; color: var(--ink); margin-top: 0.8rem; }
+        .cta-btn-ghost:hover { background: var(--ink); color: var(--bg); }
+        .menu-min { margin-top: 1.2rem !important; margin-bottom: 0 !important; font-size: 0.72rem !important; letter-spacing: 0.2em; text-transform: uppercase; opacity: 0.85; }
+        .hero-min { color: #fff; }
 
         /* POINTS */
         .points-block { background: var(--warm); padding: 6rem 2rem; }
@@ -354,6 +361,7 @@
         <li><a href="production.html" data-i18n="nav_production">Produkcija</a></li>
         <li><a href="index.html#wellness" data-i18n="nav_wellness">Fitnes</a></li>
         <li><a href="index.html#reference" data-i18n="nav_reference">Reference</a></li>
+        <li><a href="meni.html" data-i18n="nav_menu">Meni</a></li>
         <li><a href="blog.html" data-i18n="nav_blog">Blog</a></li>
         <li><a href="index.html#contact" data-i18n="nav_contact">Kontakt</a></li>
         <li>
@@ -382,6 +390,8 @@
         <h1 class="page-hero-title" data-i18n="hero_title">Ručak za vaš tim, skuvan jutros</h1>
         <p class="page-hero-sub" data-i18n="hero_sub">Svaki obrok kuvamo istog jutra kada ga isporučujemo, od kvalitetnih namirnica i bez ostataka od prethodnog dana. Za korporacije i male timove.</p>
         <a href="index.html#contact" class="cta-btn hero-cta" data-i18n="hero_cta">Zatražite Ponudu</a>
+        <a href="meni.html" class="cta-btn hero-cta hero-cta-alt" data-i18n="menu_cta">Pogledajte meni ove nedelje</a>
+        <p class="menu-min hero-min" data-i18n="menu_min">Za firme od 8 porcija po danu</p>
     </div>
 </section>
 
@@ -499,6 +509,8 @@
     <h2 class="fade-in-up" data-i18n="cta_title">Hranimo vaš tim, svakog radnog dana.</h2>
     <p class="fade-in-up" data-i18n="cta_text">Recite nam koliko vas je i šta volite. Odgovaramo u roku od 24 sata sa menijem i ponudom.</p>
     <a href="index.html#contact" class="cta-btn fade-in-up" data-i18n="cta_btn">Zatražite Ponudu</a>
+    <a href="meni.html" class="cta-btn cta-btn-ghost fade-in-up" data-i18n="menu_cta">Pogledajte meni ove nedelje</a>
+    <p class="menu-min fade-in-up" data-i18n="menu_min">Za firme od 8 porcija po danu</p>
 </section>
 
 <!-- FOOTER -->
@@ -514,6 +526,7 @@
                 <a href="production.html" data-i18n="nav_production">Produkcija</a>
                 <a href="index.html#wellness" data-i18n="nav_wellness">Fitnes</a>
                 <a href="index.html#reference" data-i18n="nav_reference">Reference</a>
+                <a href="meni.html" data-i18n="nav_menu">Meni</a>
                 <a href="blog.html" data-i18n="nav_blog">Blog</a>
                 <a href="index.html#contact" data-i18n="nav_contact">Kontakt</a>
             </div>
@@ -563,11 +576,11 @@ document.querySelectorAll('.nav-links a').forEach(a => {
 // i18n
 const translations = {
     en: {
-        nav_corporate: "Corporate", nav_production: "Production", nav_wellness: "Fitness", nav_reference: "Clients", nav_blog: "Blog", nav_contact: "Contact",
+        nav_corporate: "Corporate", nav_production: "Production", nav_wellness: "Fitness", nav_reference: "Clients", nav_menu: "Menu", nav_blog: "Blog", nav_contact: "Contact",
         hero_tag: "Swastha Corporate &middot; Quality as an everyday standard.",
         hero_title: "Lunch for your team, cooked this morning",
         hero_sub: "We cook every meal the same morning we deliver it, from quality ingredients and with no leftovers from the day before. For corporations and small teams alike.",
-        hero_cta: "Request a Proposal",
+        hero_cta: "Request a Proposal", menu_cta: "See this week's menu", menu_min: "For companies, from 8 portions per day", menu_cta_short: "This week's menu · from 8 portions", 
         intro_label: "How It Works",
         intro_title: "A healthy lunch for the whole team, worry-free.",
         intro_text: "Soup or potage, a main course and a salad, all in one package, ready to serve. Your team gets a fresh, balanced lunch, while you skip the organizing, delivery and cleanup. We just agree once on the menu and the schedule.",

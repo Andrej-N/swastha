@@ -195,6 +195,9 @@
             border: 1px solid var(--ink);
         }
         .cta-btn:hover { background: transparent; color: var(--ink); }
+        .cta-btn-ghost { background: transparent; color: var(--ink); margin: 0.8rem 0.3rem 0; }
+        .cta-btn-ghost:hover { background: var(--ink); color: var(--bg); }
+        .cta-section .menu-min { margin-top: 1.2rem; margin-bottom: 0; font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; opacity: 0.85; }
 
         /* REFERENCES + VIDEO */
         .refs { padding: 7rem 2rem; max-width: 1100px; margin: 0 auto; }
@@ -307,6 +310,7 @@
         <li><a href="production.html" class="active" data-i18n="nav_production">Produkcija</a></li>
         <li><a href="index.html#wellness" data-i18n="nav_wellness">Fitnes</a></li>
         <li><a href="index.html#reference" data-i18n="nav_reference">Reference</a></li>
+        <li><a href="meni.html" data-i18n="nav_menu">Meni</a></li>
         <li><a href="blog.html" data-i18n="nav_blog">Blog</a></li>
         <li><a href="index.html#contact" data-i18n="nav_contact">Kontakt</a></li>
         <li>
@@ -424,6 +428,8 @@
     <h2 class="fade-in-up" data-i18n="cta_title">Hranimo vašu sledeću produkciju.</h2>
     <p class="fade-in-up" data-i18n="cta_text">Recite nam o snimanju — trajanje, veličina ekipe, lokacija. Odgovaramo u roku od 24 sata sa ponudom i menijem.</p>
     <a href="index.html#contact" class="cta-btn fade-in-up" data-i18n="cta_btn">Zatražite Ponudu</a>
+    <a href="meni.html" class="cta-btn cta-btn-ghost fade-in-up" data-i18n="menu_cta">Pogledajte meni ove nedelje</a>
+    <p class="menu-min fade-in-up" data-i18n="menu_min">Za firme od 8 porcija po danu</p>
 </section>
 
 <footer>
@@ -438,6 +444,7 @@
                 <a href="production.html" data-i18n="nav_production">Produkcija</a>
                 <a href="index.html#wellness" data-i18n="nav_wellness">Fitnes</a>
                 <a href="index.html#reference" data-i18n="nav_reference">Reference</a>
+                <a href="meni.html" data-i18n="nav_menu">Meni</a>
                 <a href="blog.html" data-i18n="nav_blog">Blog</a>
                 <a href="index.html#contact" data-i18n="nav_contact">Kontakt</a>
             </div>
@@ -484,7 +491,7 @@ document.querySelectorAll('.nav-links a').forEach(a => {
 
 const translations = {
     en: {
-        nav_corporate: "Corporate", nav_production: "Production", nav_wellness: "Fitness", nav_reference: "Clients", nav_blog: "Blog", nav_contact: "Contact",
+        nav_corporate: "Corporate", nav_production: "Production", nav_wellness: "Fitness", nav_reference: "Clients", nav_menu: "Menu", nav_blog: "Blog", nav_contact: "Contact",
         hero_tag: "Swastha Production &middot; A good meal. No compromise.",
         hero_title: "We feed the set, from first call to final frame",
         hero_sub: "Catering and craft service for film and television productions. Fresh, balanced meals and snacks that keep the whole crew moving — no downtime, no drama.",
@@ -511,7 +518,7 @@ const translations = {
         cta_label: "Contact",
         cta_title: "We'll feed your next production.",
         cta_text: "Tell us about the shoot — duration, crew size, location. We respond within 24 hours with a proposal and a menu.",
-        cta_btn: "Request a Proposal",
+        cta_btn: "Request a Proposal", menu_cta: "See this week's menu", menu_min: "For companies, from 8 portions per day",
         footer_navigate: "Navigate", footer_connect: "Connect", footer_reach: "Reach Us",
         footer_rights: "All rights reserved.",
     }

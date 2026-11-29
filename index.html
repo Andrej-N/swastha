@@ -251,6 +251,11 @@
             font-size: 1.05rem; margin-top: 2.5rem; font-weight: 200;
             letter-spacing: 0.05em; opacity: 0;
         }
+        .hero-menu-wrap { margin-top: 2.2rem; display: flex; flex-direction: column; align-items: center; gap: 0.8rem; opacity: 0; }
+        .hero-menu { display: inline-flex; align-items: center; gap: 1rem; padding: 1rem 2.2rem; border: 1px solid var(--ink); color: var(--ink); text-decoration: none; font-size: 0.75rem; letter-spacing: 0.25em; text-transform: uppercase; transition: background 0.4s, color 0.4s; }
+        .hero-menu:hover { background: var(--ink); color: var(--bg); }
+        .hero-menu .arrow { width: 20px; height: 1px; background: currentColor; }
+        .hero-menu-min { font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--line-color); }
         .hero-scroll-indicator {
             position: absolute; bottom: 3rem; left: 50%; transform: translateX(-50%);
             display: flex; flex-direction: column; align-items: center; gap: 0.8rem; opacity: 0;
@@ -792,6 +797,7 @@
         <li><a href="production.html" data-i18n="nav_production">Produkcija</a></li>
         <li><a href="#wellness" data-i18n="nav_wellness">Fitnes</a></li>
         <li><a href="#reference" data-i18n="nav_reference">Reference</a></li>
+        <li><a href="meni.html" data-i18n="nav_menu">Meni</a></li>
         <li><a href="blog.html" data-i18n="nav_blog">Blog</a></li>
         <li><a href="#contact" data-i18n="nav_contact">Kontakt</a></li>
         <li>
@@ -830,6 +836,10 @@
             <span class="line"><span style="font-size: 0.28em; letter-spacing: 0.4em; display: inline-block; margin-top: 0.5em; font-weight: 300; opacity: 0.8;">Catering</span></span>
         </h1>
         <p class="hero-subtitle" id="heroSub" data-i18n="hero_sub">Skuvano tog jutra.</p>
+        <div class="hero-menu-wrap" id="heroMenu">
+            <a href="meni.html" class="hero-menu"><span data-i18n="menu_cta">Pogledajte meni ove nedelje</span><span class="arrow"></span></a>
+            <p class="hero-menu-min" data-i18n="menu_min">Za firme od 8 porcija po danu</p>
+        </div>
     </div>
     <div class="hero-scroll-indicator" id="heroScroll">
         <span>Scroll</span>
@@ -888,6 +898,7 @@
                 <li data-i18n="svc2_p1">Supa/potaž, glavno jelo i salata, skuvano i upakovano tog jutra</li>
                 <li data-i18n="svc2_p2">Za korporacije i male firme</li>
             </ul>
+            <a href="meni.html" class="service-link" style="margin-bottom:0.8rem"><span data-i18n="menu_cta_short">Meni ove nedelje · od 8 porcija</span><span class="arrow"></span></a>
             <a href="corporate.html" class="service-link"><span data-i18n="svc_cta">Saznaj više</span><span class="arrow"></span></a>
         </div>
         <div class="service-card">
@@ -1220,6 +1231,7 @@
                 <a href="production.html" data-i18n="nav_production">Produkcija</a>
                 <a href="#wellness" data-i18n="nav_wellness">Fitnes</a>
                 <a href="#reference" data-i18n="nav_reference">Reference</a>
+                <a href="meni.html" data-i18n="nav_menu">Meni</a>
                 <a href="blog.html" data-i18n="nav_blog">Blog</a>
                 <a href="#contact" data-i18n="nav_contact">Kontakt</a>
             </div>
@@ -1312,6 +1324,7 @@ window.addEventListener('load', () => {
     });
     setTimeout(() => { tag.style.transition = 'all 1s cubic-bezier(0.16,1,0.3,1)'; tag.style.opacity = '1'; tag.style.transform = 'translateY(0)'; }, 800);
     setTimeout(() => { sub.style.transition = 'all 1s cubic-bezier(0.16,1,0.3,1)'; sub.style.opacity = '1'; }, 1100);
+    setTimeout(() => { const hm = document.getElementById('heroMenu'); hm.style.transition = 'opacity 1s cubic-bezier(0.16,1,0.3,1)'; hm.style.opacity = '1'; }, 1300);
     setTimeout(() => { scroll.style.transition = 'opacity 1s ease'; scroll.style.opacity = '1'; }, 1600);
 
     // GSAP line drawing — uses the SVG container as trigger so it finishes at footer
@@ -1520,10 +1533,10 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
 const translations = {
     en: {
         // Nav
-        nav_corporate: "Corporate", nav_production: "Production", nav_wellness: "Fitness", nav_reference: "Clients", nav_blog: "Blog", nav_contact: "Contact",
+        nav_corporate: "Corporate", nav_production: "Production", nav_wellness: "Fitness", nav_reference: "Clients", nav_menu: "Menu", nav_blog: "Blog", nav_contact: "Contact",
         // Hero
         hero_tag: "Corporate Catering &middot; Production &middot; Fitness",
-        hero_sub: "Cooked this morning.",
+        hero_sub: "Cooked this morning.", menu_cta: "See this week's menu", menu_min: "For companies, from 8 portions per day", menu_cta_short: "This week's menu · from 8 portions", 
         // Philosophy
         phil_label: "Our Philosophy",
         phil_text: "We believe every good day starts with the right fuel. That is why we cook everything the same morning we deliver it, from quality ingredients, with no leftovers and no reheated food from the day before, whether we are feeding a team at the office, a film crew on set, or one person committed to their health.",

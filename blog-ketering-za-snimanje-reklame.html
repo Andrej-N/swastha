@@ -253,6 +253,8 @@
             text-transform: uppercase; text-decoration: none; transition: all 0.4s ease;
         }
         .cta-banner-btn:hover { background: var(--gold); color: #fff; }
+        .cta-menu { margin-left: 0.6rem; margin-top: 0.6rem; }
+        .cta-menu-min { margin-top: 1.1rem; font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-light); }
 
         footer { padding: 4rem 3rem 2rem; border-top: 1px solid var(--border); position: relative; z-index: 2; }
         .footer-top { display: flex; justify-content: space-between; align-items: start; max-width: 1200px; margin: 0 auto 4rem; }
@@ -338,6 +340,7 @@
         <li><a href="index.html#services" data-i18n="nav_services">Services</a></li>
         <li><a href="corporate.html" data-i18n="nav_corporate">Corporate</a></li>
         <li><a href="production.html" data-i18n="nav_production">Production</a></li>
+        <li><a href="meni.html" data-i18n="nav_menu">Menu</a></li>
         <li><a href="blog.html" class="active" data-i18n="nav_blog">Blog</a></li>
         <li><a href="index.html#contact" data-i18n="nav_contact">Contact</a></li>
         <li>
@@ -517,6 +520,8 @@
     <h2 class="cta-banner-title" data-i18n="cta_title">Shooting a Commercial or a Music Video?</h2>
     <p class="cta-banner-sub" data-i18n="cta_sub">Send us the date, the call time, the location and the headcount. We respond within 24 hours with a menu and a proposal built around your shooting day.</p>
     <a href="index.html#contact" class="cta-banner-btn" data-i18n="cta_explore">Request a Quote</a>
+    <a href="meni.html" class="cta-banner-btn cta-menu" data-i18n="menu_cta">See this week's menu</a>
+    <p class="cta-menu-min" data-i18n="menu_min">For companies, from 8 portions per day</p>
 </section>
 
 <!-- FOOTER -->
@@ -531,6 +536,7 @@
                 <a href="index.html#services" data-i18n="nav_services">Services</a>
                 <a href="corporate.html" data-i18n="nav_corporate">Corporate</a>
                 <a href="production.html" data-i18n="nav_production">Production</a>
+                <a href="meni.html" data-i18n="nav_menu">Menu</a>
                 <a href="blog.html" data-i18n="nav_blog">Blog</a>
             </div>
             <div class="footer-col">
@@ -598,7 +604,7 @@ const translations = {
         fp_title: "Skuvano tog jutra. Nikad jučerašnja hrana.",
         fp_text: "Svaki obrok koji isporučujemo kuvamo istog jutra, od pažljivo biranih, kvalitetnih namirnica. Bez ostataka i bez podgrevanja hrane od prethodnog dana. Za velike kompanije i male timove.",
         fp_link: "Ketering za Firme",
-        nav_services: "Usluge", nav_corporate: "Korporativno", nav_production: "Produkcija", nav_blog: "Blog", nav_contact: "Kontakt",
+        nav_services: "Usluge", nav_corporate: "Korporativno", nav_production: "Produkcija", nav_menu: "Meni", nav_blog: "Blog", nav_contact: "Kontakt",
         cat_production: "Ketering za Produkciju",
         article_date: "6. oktobar 2026.",
         read_time: "8 min čitanja",
@@ -646,7 +652,7 @@ const translations = {
         rel3_title: "Koliko Košta Filmski Ketering po Danu Snimanja: Vodič kroz Budžet za Produkciju",
         cta_title: "Snimate Reklamu ili Spot?",
         cta_sub: "Pošaljite nam datum, vreme početka, lokaciju i broj ljudi. U roku od 24 sata šaljemo meni i ponudu napravljenu oko vašeg dana snimanja.",
-        cta_explore: "Zatražite Ponudu",
+        cta_explore: "Zatražite Ponudu", menu_cta: "Pogledajte meni ove nedelje", menu_min: "Za firme od 8 porcija po danu",
         footer_navigate: "Navigacija",
         footer_connect: "Povežite Se",
         footer_reach: "Kontaktirajte Nas",
