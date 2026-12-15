@@ -73,3 +73,38 @@ zdravi obroci za firme, dostava hrane za firme, dnevni obroci za zaposlene
 catering belgrade, corporate catering serbia, healthy catering,
 office lunch catering, corporate meal delivery, event catering belgrade,
 workplace wellness nutrition, healthy meal delivery belgrade
+
+## Writing for AI Search (ChatGPT, Perplexity, Gemini, Google AI Overviews)
+
+AI assistants quote short, self-contained passages. Write so any single paragraph can be lifted out and still be correct:
+
+- **Answer first:** the first paragraph answers the title in 2 to 4 sentences, with the key facts (minimum 8 portions per day, menu on Wednesday, orders by Friday, cooked the same morning, Belgrade).
+- **Name the entity:** say "Swastha" or "Swastha Catering" inside answers, not only "we", so a quoted sentence still says who it is about.
+- **Question headings:** use real questions people type or ask (h2/h3), each followed by a complete 2 to 4 sentence answer. Mirror the questions in `FAQPage` JSON-LD with the same text that is visible on the page.
+- **Fact tables:** a short table of facts (city, minimum, deadline, price model, contact) is easy for AI to extract.
+- **Consistent facts everywhere:** the same numbers on the post, `corporate.html`, `index.html` JSON-LD and `llms.txt`. Never invent policies, prices or delivery zones.
+- **Link the cluster:** every corporate post links to the pillar (`blog-ketering-za-firme-beograd.html`), the FAQ hub (`blog-ketering-za-firme-pitanja-odgovori.html`), `meni.html` and `corporate.html`.
+- **Outside the site matters more than any file:** AI answers lean on Google Business Profile, Bing index (ChatGPT search uses Bing), reviews and mentions on other Serbian sites. Keep those current.
+
+## llms.txt
+
+`llms.txt` stays in the root and gets each new post in its Blog list. It is cheap to keep, but there is no evidence that major AI search engines use it for ranking or citations, so it is a bonus, not a strategy. Crawlable HTML, `robots.txt` access for AI bots, JSON-LD and answer-first content do the real work.
+
+## Image Library (rotate, do not repeat)
+
+Real Swastha photos in `images/`. Use a different hero for every post and do not reuse the previous post's images. No new Unsplash images: if a new photo is needed, cut a frame from `videos/` with ffmpeg (avoid frames with text overlays).
+
+| File | What it shows | Size | Good for |
+|------|---------------|------|----------|
+| swastha-bife-linija-traitors.jpg | Line of chafing dishes, outdoor buffet (Traitors Srbija) | 1080x720 | Hero, events, location catering |
+| swastha-pecenje-cafing.jpg | Roast pork in a chafing dish | 1080x720 | Hero, events, production |
+| swastha-pirinac-limeta.jpg | Lime rice, gloved hand serving | 1080x720 | Hero, lunch |
+| swastha-sveze-voce-bife.jpg | Fruit salad with strawberries and blueberries | 1080x720 | Craft service, desserts, summer |
+| swastha-puding-desert.jpg | Pudding with chocolate drops | 1080x720 | Desserts, events |
+| swastha-grilovano-povrce.jpg | Grilled vegetables | 900x600 | Inline, Lenten, vegetarian |
+| swastha-pekarski-krompir.jpg | Roast potatoes with herbs | 900x600 | Inline, cards |
+| swastha-supa-hleb-set.jpg | Soup pot and rye bread basket | 900x600 | Inline, cards, winter |
+| swastha-salat-bar.jpg | Green salad with beetroot | 900x600 | Inline, cards |
+| swastha-kuhinja-priprema.jpg | Prep at the kitchen counter | 720x480 | Inline, cards, "cooked this morning" |
+| swastha-kuhinja-beograd.jpg | Founder in the Swastha kitchen | 720x480 | Cards, bottom promise block |
+| swastha-tuna-obrok-kutija.jpg, swastha-korporativni-obroci.jpg, swastha-meni-spread.jpg, swastha-fitnes-obrok.jpg | Packed meals, product shots | large | Office lunch posts (already used often, use sparingly) |
